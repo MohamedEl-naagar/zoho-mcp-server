@@ -2,6 +2,8 @@
 
 A [Model Context Protocol](https://modelcontextprotocol.io) server for Zoho CRM, built with NestJS. It lets any MCP-compatible AI agent (Claude, Cursor, etc.) talk to your Zoho CRM directly — search contacts, create deals, update leads — without you writing a single API call manually.
 
+![Zoho MCP Server Interface](zoho_mcp.png)
+
 > Built with `@rekog/mcp-nest`, Zoho CRM v7 API, and TypeScript.
 
 ---
@@ -89,7 +91,7 @@ ZOHO_CLIENT_ID=...
 ZOHO_CLIENT_SECRET=...
 ZOHO_REFRESH_TOKEN=...
 
-# Your Zoho data center: com | eu | in | com.au | jp | com.cn | zohocloud.ca
+# Your Zoho data center: com | sa | eu | in | com.au | jp | com.cn | zohocloud.ca
 ZOHO_ACCOUNTS_DOMAIN=com
 
 PORT=3000
