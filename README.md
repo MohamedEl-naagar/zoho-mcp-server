@@ -71,7 +71,7 @@ Save the `refresh_token` — it doesn't expire unless you revoke it.
 ### 2. Clone and install
 
 ```bash
-git clone https://github.com/your-username/zoho-mcp-server.git
+git clone https://github.com/MohamedEl-naagar/zoho-mcp-server
 cd zoho-mcp-server
 npm install
 ```
